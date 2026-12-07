@@ -1,2 +1,11 @@
-# dongfeng-nissan-cafe-site-preview
-Compiled cafe website publication
+# 东风日产咖啡社
+
+[打开游戏](https://kelisi21.github.io/dongfeng-nissan-cafe/)
+
+经营一家现代像素咖啡馆：安排员工、搭配菜单、布置空间，观察客流与每天的收支。
+
+本仓库仅保存可公开访问的游戏网页与素材，用于GitHub Pages发布。完整开发源码及开发记录不在这里公开。
+
+当前版本和更新记录可在游戏「设置 → 更新日志」查看。进度保存在当前浏览器，游戏设置支持导入与导出。
+
+字体授权文件随字体保留在 `fonts/`。

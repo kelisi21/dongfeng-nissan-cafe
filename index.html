@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#292724">
+  <meta name="description" content="开一家属于自己的咖啡社。布置空间、搭配菜单、培养员工，让每一天都有一点新故事。">
+  <title>东风日产咖啡社 · 开店的每一天</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/cafe-letter.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-C97Jrvmb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BskHtum4.css">
+</head>
+<body>
+  <main id="game">
+    <section class="scene-viewport" aria-label="咖啡馆店景">
+      <div id="scene" class="scene"></div>
+      <div id="build-banner" class="build-banner" hidden><span id="build-tool-name"></span><span id="build-hint">点击地板放置</span><button data-action="rotate-tool" aria-label="旋转设施"></button><button data-action="cancel-tool" aria-label="取消建造"></button></div>
+      <div id="toast" class="toast" role="status" hidden></div>
+    </section>
+    <aside class="control-desk" aria-label="经营操作台">
+    <header class="game-hud">
+      <button class="brand" data-view="settings" aria-label="咖啡社设置"><span id="brand-icon" class="brand-icon"></span><span><strong id="shop-name">东风日产咖啡社</strong><span id="shop-grade" class="brand-caption"></span></span></button>
+      <div class="money-hud"><span id="money-icon"></span><div><strong id="cash">1,200</strong><span id="daily-income">今日收入 0</span></div></div>
+      <button id="sound" class="hud-icon" data-action="sound" aria-label="开启声音"></button><button id="settings" class="hud-icon" data-view="settings" aria-label="设置"></button>
+    </header>
+    <div class="desk-time">
+      <div class="day-hud"><span id="weather-icon" class="weather-icon"></span><div class="day-label"><strong id="day-label">第1天</strong><span id="clock-label">07:00 · 员工到店</span><div class="day-track"><span id="day-fill"></span></div></div><div class="time-controls"><button id="pause" class="round-button" data-action="pause" aria-label="暂停时间"></button><button data-action="speed" data-value="0.5" aria-pressed="false">0.5×</button><button data-action="speed" data-value="1" aria-pressed="true">1×</button><button data-action="speed" data-value="2" aria-pressed="false">2×</button></div></div>
+      <div class="open-day"><span id="weather-note" class="sr-only"></span><button id="start-day" class="start-button" data-action="report"></button></div>
+      <div class="scene-caption"><span class="live-dot"></span><span id="scene-status">准备好第一杯咖啡</span><span class="camera-help">拖动画面平移 · 滚轮缩放</span></div>
+    </div>
+    <nav id="dock" class="dock" aria-label="咖啡社管理工具"></nav>
+    <div class="desk-monitor">
+      <aside class="goals-panel" aria-label="咖啡社星级目标"><button id="goals-toggle" class="goals-heading" aria-expanded="false"><span class="goal-medal" id="goal-medal"></span><span><span id="goal-stars" class="star-row"></span><strong id="goal-title">街角新店</strong></span><span class="collapse-mark">目标</span></button><div id="goal-content" hidden><div id="goal-list"></div></div><button id="claim-star" class="primary-button full" data-action="star" hidden></button><div id="research-mini" hidden></div></aside>
+      <div id="issues" class="issues-stack" aria-live="polite"></div>
+    </div>
+    <aside id="drawer" class="drawer" aria-labelledby="drawer-title" hidden><header class="drawer-heading"><div><span id="drawer-symbol"></span><h2 id="drawer-title"></h2></div><button class="icon-button" data-action="close-drawer" aria-label="关闭面板"></button></header><div id="drawer-body" class="drawer-body"></div></aside>
+    <div id="camera-tools" class="camera-tools" aria-label="店景视角"></div>
+    </aside>
+    <dialog id="report-dialog" class="report-dialog" aria-labelledby="report-title"><div id="report-content"></div></dialog>
+    <dialog id="confirm-dialog" class="confirm-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title"></h2><p id="confirm-text"></p><div class="button-row"><button class="secondary-button" id="confirm-cancel">取消</button><button class="primary-button" id="confirm-yes">确认</button></div></dialog>
+    <input id="import-file" type="file" accept=".json,application/json" hidden>
+  </main>
+  <noscript>东风日产咖啡社需要启用JavaScript才能营业。</noscript>
+</body>
+</html>
